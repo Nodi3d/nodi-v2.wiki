@@ -3,3 +3,11 @@
 The example projects can be accessed via the File menu.
 
 * [Attractor](https://v2.nodi3d.com/?example=Attractor)
+* [Circle Basic](https://v2.nodi3d.com/?example=CircleBasic)
+* [Wave Spring](https://v2.nodi3d.com/?example=WaveSpring)
+* [Hyperboloid](https://v2.nodi3d.com/?example=Hyperboloid)
+* [Tile Pattern](https://v2.nodi3d.com/?example=TilePattern)
+* [Brick Wall](https://v2.nodi3d.com/?example=BrickWall)
+* [Shell](https://v2.nodi3d.com/?example=Shell)
+* [Revolution](https://v2.nodi3d.com/?example=Revolution)
+* [Sweep](https://v2.nodi3d.com/?example=Sweep)
