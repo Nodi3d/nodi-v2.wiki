@@ -2,5 +2,5 @@
 https://v2.nodi3d.com/
 
 * [[Walk Through Tutorial|Walk-Through-Tutorial]]
-* [[Files|Files]]
+* [[File Import and Export|File-Import-and-Export]]
 * [[Examples|Examples]]
