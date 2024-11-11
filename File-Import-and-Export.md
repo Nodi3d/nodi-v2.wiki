@@ -1,5 +1,6 @@
 ## Exporting a node graph
 To export the node graph currently being edited, select Save from the File menu or press `Command (Mac) / Ctrl (Windows) + S`.
+
 <img width="477" alt="save-file" src="https://github.com/user-attachments/assets/a883fccc-3297-43bd-8d6b-66283895f466">
 
 The exported node graph is saved in JSON format.
