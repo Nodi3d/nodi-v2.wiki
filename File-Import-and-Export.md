@@ -8,7 +8,7 @@ The exported node graph is saved in JSON format.
 ## Importing a node graph
 To import a node graph, select Open from the File menu or press `Command (Mac) / Ctrl (Windows) + O` to choose a node graph file from your computer and load it.
 
-## Exporting Geometry
+## Exporting a geometry
 
 When a node is selected, opening the **Geometry** tab allows you to access a menu for exporting the geometry data output from the selected node.
 
