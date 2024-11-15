@@ -72,3 +72,27 @@ By connecting the position data output of the `Square Grid`, which represents it
 
 <img width="1136" alt="t8-arrange-grid" src="https://github.com/user-attachments/assets/f6650eb1-1953-4fe0-96be-dbddae73a21a">
 
+## Create an Attractor
+
+An **attractor** is an object that influences other objects based on spatial relationships, such as distance.  
+In following sections, we will create an attractor that changes the size of spheres based on their distance from the attractor.
+
+First, create the attractor's position data using a `Construct Point` node.
+
+Next, calculate the distance between the vertex coordinates output from the Square Grid and the attractor's position using a `Distance` node.
+
+<img width="1136" alt="t9-attractor-distance" src="https://github.com/user-attachments/assets/2a47177e-f33d-467f-9e03-596c734569fc">
+
+To change the size of the geometry arranged on the grid via the `Move` node, use a `Scale` node. The `Scale` node takes the following inputs:  
+
+- **Geometry to scale**  
+- **Center point for scaling**  
+- **Scale factor**
+
+Connect the **output of the `Move` node** to the geometry input of the Scale node,  
+and the **output of the `Square Grid`** to the center position input.
+
+https://github.com/user-attachments/assets/8adb6512-37cb-4f1e-8c19-50ac482adcac
+
+
+
