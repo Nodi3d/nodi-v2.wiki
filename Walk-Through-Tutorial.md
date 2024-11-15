@@ -45,4 +45,9 @@ https://github.com/user-attachments/assets/e987b137-32a8-4386-80c4-72d9807975dc
 
 This achieves the simplest form of parametric modeling!
 
+## Move a Sphere
+
+By connecting the output of the `Sphere` node to a `Move` node, you can change the position of the sphere.
+
+https://github.com/user-attachments/assets/30a78abc-a15a-4919-b743-cce6c35774cd
 
