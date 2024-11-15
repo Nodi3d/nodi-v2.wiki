@@ -100,7 +100,12 @@ However, directly inputting the `Distance` values into the scale factor would re
 
 <img width="1136" alt="t11-scale-by-attractor" src="https://github.com/user-attachments/assets/ee90b069-7ef8-4511-a133-3cb28e11fa48">
 
-## Provide a UI for editing the attractor's position
+## Adjust the Attractor's Position to Be Relative to the Grid
 
+In the current setup, you can edit the attractor's position by adjusting the **XY properties** of the Construct Point node. However, the attractor's position is not relative to the grid size, so when the grid size changes, the attractor's position becomes misaligned.
 
+For example, if the grid size spans **X: 0 to 10** and **Y: 0 to 10**, and the attractor is positioned at **(5, 5)**, it will be perfectly centered on the grid.  
+However, if the grid size doubles along both the X and Y axes, the attractor's position remains at **(5, 5)**, which is no longer the center of the grid.  
+
+This misalignment occurs because the attractor's position is defined in absolute terms rather than being relative to the grid's size.
 
