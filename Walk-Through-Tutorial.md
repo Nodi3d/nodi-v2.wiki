@@ -121,10 +121,11 @@ The grid size is determined by two inputs of the `Square Grid` node:
 
 Edit the node graph so that these inputs are influenced by values output from `Number` nodes.
 
-<img width="749" alt="t14-grid-variables" src="https://github.com/user-attachments/assets/53af0c2d-690b-4134-8917-0ce1263945a9">
+<img width="776" alt="t13-grid-variables" src="https://github.com/user-attachments/assets/553cd8c7-7ca3-4bdf-a22d-4ed75be6d29b">
 
 The grid size is calculated as **"cell size × number of cells"**.  
 
 To represent this, connect the outputs of the two **Number** nodes to a **Multiply** node.
 
+<img width="843" alt="t14-multiply-grid-variables" src="https://github.com/user-attachments/assets/41988b78-fdc9-43c7-b243-b2b1985ed32b">
 
