@@ -13,7 +13,7 @@ In the node search bar, type "Sphere" to display the sphere node as a suggestion
 
 https://github.com/user-attachments/assets/a10762a9-bf70-481e-b41d-405b39d58822
 
-## ## Check the Node Information
+## Check the Node Information
 
 When you click on a node placed on the node canvas, the information of the selected node is displayed in the Node Inspector.
 
