@@ -112,3 +112,12 @@ However, if the grid size doubles along both the X and Y axes(**0 to 20**), the 
 
 This misalignment occurs because the attractor's position is defined in absolute terms rather than being relative to the grid's size.
 
+To make the attractor's position relative to the grid size, first modify the setup to output the grid's size as a variable from a separate node.
+
+The grid size is determined by two inputs of the `Square Grid` node:  
+
+- The input that sets the size of each cell.  
+- The inputs that set the number of cells along the X and Y axes.  
+
+Edit the node graph so that these inputs are influenced by values output from `Number` nodes.
+
