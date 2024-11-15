@@ -144,3 +144,7 @@ By connecting the previously calculated grid size values as inputs to the `MDSli
 https://github.com/user-attachments/assets/858486e8-b7dd-4e83-b4df-68a8a20a5b58
 
 Finally, connect the output of the `MDSlider` to the input of the `Distance` node. This ensures that the attractor's position is determined relative to the grid size.
+
+https://github.com/user-attachments/assets/50a72b89-e019-4c5d-9bbe-496cca67eb72
+
+
