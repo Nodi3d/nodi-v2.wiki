@@ -129,12 +129,13 @@ To represent this, connect the outputs of the two **Number** nodes to a **Multip
 
 <img width="843" alt="t14-multiply-grid-variables" src="https://github.com/user-attachments/assets/41988b78-fdc9-43c7-b243-b2b1985ed32b">
 
-The attractor's position will be determined using an **MDSlider** node.
 
-The **MDSlider** node provides a UI for editing 2D values. The values edited in the Inspector always range from **0.0 to 1.0**. The actual output from the MDSlider is calculated based on the configured numerical range using the formula:  
-\[
-\text{Output} = (\text{max} - \text{min}) \cdot t + \text{min}
-\]
-where \( t \) is the value in the range of **0.0 to 1.0**.
+The attractor's position will be determined using an `MDSlider` node.
 
-By connecting the previously calculated grid size values as inputs to the MDSlider, the coordinates output from the MDSlider will always fall within the range of **(0.0 to grid size)**.
+The `MDSlider` node provides a UI for editing 2D values. The values edited in the Inspector always range from **0.0 to 1.0**. The actual output from the MDSlider is calculated based on the configured numerical range using the formula:  
+
+`output = (max - min) * t + min`
+
+where `t` is the value in the range of **0.0 to 1.0**.
+
+By connecting the previously calculated grid size values as inputs to the `MDSlider`, the coordinates output from the `MDSlider` will always fall within the range of **(0.0 to grid size)**.
