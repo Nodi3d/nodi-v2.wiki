@@ -45,6 +45,14 @@ https://github.com/user-attachments/assets/e987b137-32a8-4386-80c4-72d9807975dc
 
 This achieves the simplest form of parametric modeling!
 
+### How to Disconnect Nodes
+
+To disconnect an edge between nodes, right-click on the input or output connected by the edge and select **Disconnect** from the menu.  
+
+Alternatively, you can hold the **[Ctrl or Command]** key and left-drag to activate a drawing tool for quickly cutting multiple edges at once.
+
+https://github.com/user-attachments/assets/fcdc98bd-d5e2-4f1d-b94d-a12d3b900227
+
 ## Move a Sphere
 
 By connecting the output of the `Sphere` node to a `Move` node, you can change the position of the sphere.
