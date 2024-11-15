@@ -139,3 +139,7 @@ The `MDSlider` node provides a UI for editing 2D values. The values edited in th
 where `t` is the value in the range of **0.0 to 1.0**.
 
 By connecting the previously calculated grid size values as inputs to the `MDSlider`, the coordinates output from the `MDSlider` will always fall within the range of **(0.0 to grid size)**.
+
+
+https://github.com/user-attachments/assets/858486e8-b7dd-4e83-b4df-68a8a20a5b58
+
