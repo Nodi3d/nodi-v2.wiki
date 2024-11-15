@@ -53,3 +53,14 @@ The `Move` node accepts geometry data to be moved and a vector representing the 
 
 https://github.com/user-attachments/assets/30a78abc-a15a-4919-b743-cce6c35774cd
 
+At this point, you may notice that two spheres are displayed.  
+This happens because the geometry output from the original `Sphere` node and the geometry moved by the `Move` node are both being displayed.  
+
+If you want to hide certain
+
+https://github.com/user-attachments/assets/d9b27de8-a0c9-463d-b428-66d49967eacd
+
+ geometry, you can turn off the visibility setting of the node that outputs that geometry.
+
+
+
