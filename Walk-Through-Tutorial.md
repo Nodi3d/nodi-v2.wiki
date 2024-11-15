@@ -94,5 +94,10 @@ and the output of the `Square Grid` to the center position input.
 
 https://github.com/user-attachments/assets/8adb6512-37cb-4f1e-8c19-50ac482adcac
 
+Finally, connect the output of the `Distance` node to the scale factor input of the `Scale` node. This completes a node graph where the sphere sizes change based on their distance from the attractor's position.
+
+However, directly inputting the `Distance` values into the scale factor would result in values that are too large. To address this, use a `Division` node to scale down the `Distance` values before connecting them to the `Scale` node.
+
+<img width="1136" alt="t11-scale-by-attractor" src="https://github.com/user-attachments/assets/ee90b069-7ef8-4511-a133-3cb28e11fa48">
 
 
