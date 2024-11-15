@@ -49,5 +49,7 @@ This achieves the simplest form of parametric modeling!
 
 By connecting the output of the `Sphere` node to a `Move` node, you can change the position of the sphere.
 
+The `Move` node accepts geometry data to be moved and a vector representing the translation offset. This vector data can also be modified directly in the Inspector.
+
 https://github.com/user-attachments/assets/30a78abc-a15a-4919-b743-cce6c35774cd
 
