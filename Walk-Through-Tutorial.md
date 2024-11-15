@@ -60,6 +60,12 @@ If you want to hide certain geometry, you can turn off the visibility setting of
 
 https://github.com/user-attachments/assets/d9b27de8-a0c9-463d-b428-66d49967eacd
 
+## Arrange Spheres in a Grid
+Add a `Square Grid` node to the node canvas.  
+The `Square Grid` node allows you to create a grid with square cells by specifying its size and the number of divisions in the x and y directions.
 
+The `Square Grid` outputs rectangle curves representing each cell and the positional data of the grid's vertices. This vertex information can be viewed in the Inspector.
 
+https://github.com/user-attachments/assets/dea4ee99-c6fc-482d-a449-b27951f74b08
 
+By connecting the position data output of the `Square Grid`, which represents its vertices, to the translation vector input of the `Move` node, you can arrange spheres in a grid pattern.
