@@ -85,12 +85,12 @@ Next, calculate the distance between the vertex coordinates output from the Squa
 
 To change the size of the geometry arranged on the grid via the `Move` node, use a `Scale` node. The `Scale` node takes the following inputs:  
 
-- **Geometry to scale**  
-- **Center point for scaling**  
-- **Scale factor**
+- Geometry to scale
+- Center point for scaling
+- Scale factor
 
-Connect the **output of the `Move` node** to the geometry input of the Scale node,  
-and the **output of the `Square Grid`** to the center position input.
+Connect the output of the `Move` node to the geometry input of the Scale node,  
+and the output of the `Square Grid` to the center position input.
 
 https://github.com/user-attachments/assets/8adb6512-37cb-4f1e-8c19-50ac482adcac
 
