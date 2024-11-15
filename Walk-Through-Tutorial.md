@@ -147,7 +147,7 @@ Finally, connect the output of the `MDSlider` to the input of the `Distance` nod
 
 https://github.com/user-attachments/assets/50a72b89-e019-4c5d-9bbe-496cca67eb72
 
-## Well Done!
+## ## It's Complete!
 
 Now you have learned the basics of using Nodi.  
 By exploring other examples, you can discover the functionalities of various nodes and how to utilize them effectively.
