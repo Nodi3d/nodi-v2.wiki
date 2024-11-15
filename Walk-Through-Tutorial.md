@@ -147,4 +147,10 @@ Finally, connect the output of the `MDSlider` to the input of the `Distance` nod
 
 https://github.com/user-attachments/assets/50a72b89-e019-4c5d-9bbe-496cca67eb72
 
+## Well Done!
 
+Now you have learned the basics of using Nodi.  
+By exploring other examples, you can discover the functionalities of various nodes and how to utilize them effectively.
+
+Regarding this attractor example, note that the sphere's size and the scaling factor based on the attractor's distance are not yet relative to the grid. However, the attractor example available from the application has these aspects adjusted to be relative. Feel free to check it out if you're interested!
+https://v2.nodi3d.com/?example=Attractor
