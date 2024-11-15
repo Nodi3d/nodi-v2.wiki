@@ -123,3 +123,8 @@ Edit the node graph so that these inputs are influenced by values output from `N
 
 <img width="749" alt="t14-grid-variables" src="https://github.com/user-attachments/assets/53af0c2d-690b-4134-8917-0ce1263945a9">
 
+The grid size is calculated as **"cell size × number of cells"**.  
+
+To represent this, connect the outputs of the two **Number** nodes to a **Multiply** node.
+
+
