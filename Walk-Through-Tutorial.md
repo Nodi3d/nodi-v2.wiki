@@ -69,3 +69,6 @@ The `Square Grid` outputs rectangle curves representing each cell and the positi
 https://github.com/user-attachments/assets/dea4ee99-c6fc-482d-a449-b27951f74b08
 
 By connecting the position data output of the `Square Grid`, which represents its vertices, to the translation vector input of the `Move` node, you can arrange spheres in a grid pattern.
+
+<img width="1136" alt="t8-arrange-grid" src="https://github.com/user-attachments/assets/f6650eb1-1953-4fe0-96be-dbddae73a21a">
+
