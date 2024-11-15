@@ -3,7 +3,7 @@ This tutorial explains the basic usage of Nodi through an example of creating th
 This example demonstrates a grid of spheres whose sizes vary based on their distance from an input point.
 Here is the link to the final example: [https://v2.nodi3d.com/?example=Attractor](https://v2.nodi3d.com/?example=Attractor)
 
-https://github.com/user-attachments/assets/760fd9f7-9310-4eed-b70d-08c37a23bdda
+https://github.com/user-attachments/assets/f74cce91-0dca-4070-8f2f-0491a9b5aa13
 
 ## Add a Sphere Node
 
