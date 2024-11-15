@@ -25,10 +25,12 @@ https://github.com/user-attachments/assets/6b3f1906-db2e-4037-9432-bc7b15627a9a
 
 Each node has input parameters and output parameters. By connecting the output of one node to the input of another, you can create data flows and perform modeling.
 
+A structure consisting of nodes that hold data and edges that connect the nodes is called a **node graph**.
+
 You can check what type of data a node's input expects and what data is available from its output by hovering your mouse over the input or output sections.
 
 https://github.com/user-attachments/assets/9d7d8f70-6bb0-4082-9c8d-9da42f191e2e
 
-
+## Create a Data Flow
 
 
