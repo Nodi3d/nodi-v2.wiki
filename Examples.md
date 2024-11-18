@@ -11,3 +11,4 @@ The example projects can be accessed via the File menu.
 * [Shell](https://v2.nodi3d.com/?example=Shell)
 * [Revolution](https://v2.nodi3d.com/?example=Revolution)
 * [Sweep](https://v2.nodi3d.com/?example=Sweep)
+* [Expression](https://v2.nodi3d.com/?example=Expression)
