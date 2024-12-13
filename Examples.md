@@ -17,5 +17,4 @@ The example projects can be accessed via the File menu.
 ## Json files
 
 * [G code vase (json)](https://github.com/user-attachments/files/18122302/vase.json)
-![IMG_6776](https://github.com/user-attachments/assets/796bba60-9ce9-4fb3-8eab-ade56b0094d3)
-
+<img src="https://github.com/user-attachments/assets/796bba60-9ce9-4fb3-8eab-ade56b0094d3" alt="vase.json" width="128px" />
