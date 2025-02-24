@@ -6,7 +6,7 @@ Nodi is owned by Masatatsu Nakamura, based in Tokyo - Japan. (referred to as "I"
 ## How does Nodi collect data about me?
 Nodi collects data about you:
 
-- when you browse the Nodi website, [nodi3d.com​](https://nodi3d.com)
+- when you browse the Nodi website, [nodi3d.com​](https://nodi3d.com) & [v2.nodi3d.com](https://v2.nodi3d.com)
 - when you create an Nodi account or update your account
 - when you send support, privacy, legal, and other requests to us
 - when working with and researching current and potential customers
