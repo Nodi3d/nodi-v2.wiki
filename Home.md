@@ -4,4 +4,4 @@ https://v2.nodi3d.com/
 * [[Walk Through Tutorial|Walk-Through-Tutorial]]
 * [[File Import and Export|File-Import-and-Export]]
 * [[Examples|Examples]]
-* [[Terms of Service|of Service]]
+* [[Terms of Service|Terms of Service]]
