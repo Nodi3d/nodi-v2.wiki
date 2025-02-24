@@ -26,4 +26,6 @@ Violation of any of the terms below will result in the termination of your Accou
 * You expressly understand and agree that we shall not be liable for any direct, indirect, incidental, special, consequential or exemplary damages, including but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if we have been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the service; (ii) the cost of procurement of substitute goods and services resulting from any goods, data, information or services purchased or obtained or messages received or transactions entered into through or from the service; (iii) unauthorized access to or alteration of your transmissions or data; (iv) statements or conduct of any third party on the service; (v) or any other matter relating to the service.
 * The failure of us to exercise or enforce any right or provision of the Terms of Service shall not constitute a waiver of such right or provision. The Terms of Service constitutes the entire agreement between you and us and govern your use of the Service, superceding any prior agreements between you and us (including, but not limited to, any prior versions of the Terms of Service).
 * Questions about the Terms of Service should be sent to [contact@nodi3d.com](mailto:contact@nodi3d.com).
+
+
 The end.
